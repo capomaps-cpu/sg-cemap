@@ -1,0 +1,67 @@
+Parfait Monsieur le SG, très bonne idée ! Avec GitHub, votre application sera en ligne, accessible sur téléphone et ordinateur avec un simple lien, sans fichier.
+
+Voici la procédure complète :
+
+1. Le fichier à mettre sur GitHub
+
+Copiez tout le code ci-dessous. C'est votre application complète, version finale avec *Faute commise* + *Sexe*.
+
+*Nom du fichier à créer sur GitHub : `index.html`*
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CEM ANDRÉ PEYTAVIN</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;background:#f1f5f9;padding:12px}
+header{background:#0f172a;color:white;padding:16px;border-radius:14px;text-align:center}
+header h1{margin:0;font-size:22px}
+header p{margin:5px 0 0;opacity:.85;font-size:13px}
+.card{background:white;padding:14px;border-radius:14px;margin-top:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+input,select,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid #cbd5e1;border-radius:10px;font-size:15px}
+label{font-weight:bold;font-size:13px}
+button{border:0;padding:12px;border-radius:10px;font-weight:bold;cursor:pointer}
+.btn-add{width:100%;background:#16a34a;color:white;font-size:16px}
+.info{background:#fef9c3;padding:10px;border-radius:10px;font-size:13px;margin-top:6px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.filters button{background:#e2e8f0;padding:8px 10px;font-size:13px}
+.filters button.active{background:#0f172a;color:white}
+.eleve{background:#f8fafc;border:1px solid #e2e8f0;padding:12px;border-radius:12px;margin-top:10px}
+.eleve b{font-size:16px}
+.badge{display:inline-block;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;color:white}
+.avert{background:#f59e0b}.excl{background:#dc2626}
+.fois{background:#0f172a;color:white;padding:3px 8px;border-radius:20px;font-size:12px;font-weight:bold}
+.sexe-M{background:#2563eb;color:white;padding:3px 8px;border-radius:20px;font-size:12px;font-weight:bold}
+.sexe-F{background:#db2777;color:white;padding:3px 8px;border-radius:20px;font-size:12px;font-weight:bold}
+.actions{display:flex;gap:8px;margin-top:10px}
+.wa{flex:1;background:#25D366;color:white;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-weight:bold}
+.call{flex:1;background:#2563eb;color:white;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-weight:bold}
+.del{background:#fee2e2;color:#dc2626;padding:8px 10px}
+.stats{display:flex;gap:8px;text-align:center}
+.stat{flex:1;background:#e0f2fe;padding:10px;border-radius:10px}
+.stat b{font-size:20px;display:block}
+.btn-print{width:100%;margin-top:10px;background:#7c3aed;color:white;font-size:15px}
+.btn-export{width:100%;margin-top:10px;background:#0f172a;color:white}
+.btn-rapport{width:100%;background:#0891b2;color:white;font-size:16px;margin-top:8px}
+.rapport-niveau{border:2px solid #0f172a;border-radius:12px;padding:12px;margin-top:12px;background:#fff}
+.rapport-niveau h3{margin:0 0 8px;background:#0f172a;color:white;padding:8px;border-radius:8px;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{border:1px solid #cbd5e1;padding:7px;text-align:left}
+th{background:#f1f5f9}
+@media print{body{background:white;padding:0}.no-print{display:none!important}.rapport-niveau{break-inside:avoid;border:1px solid black}.eleve{break-inside:avoid}.print-title{display:block!important;text-align:center;font-weight:bold;font-size:18px;margin:10px 0}}
+.print-title{display:none}
+</style>
+</head>
+<body>
+<header><h1>🏫 CEM ANDRÉ PEYTAVIN</h1><p>Gestion des Élèves - SG KAMARA</p></header>
+<div class="card no-print"><h3 style="margin:0">➕ Ajouter un élève</h3>
+<label>Prénom</label><input id="prenom" placeholder="Ex: Awa" oninput="verifier()">
+<label>Nom</label><input id="nom" placeholder="Ex: Diallo" oninput="verifier()">
+<label>Sexe</label><select id="sexe"><option value="Masculin">Masculin ♂️</option><option value="Féminin">Féminin ♀️</option></select>
+<label>Classe</lab
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
